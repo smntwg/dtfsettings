@@ -16,6 +16,17 @@ const amaya = {
   note: "instant peel; cotton 160°C for 3 seconds, blends 150°C for 10 seconds, polyester 130°C for 15 seconds"
 };
 
+const dtfOwlTotes = {
+  label: "DTF Owl, transfers for tote bags",
+  url: "https://dtfowl.com/iron-on-transfers-for-tote-bags",
+  note: "standard canvas 150–160°C 12–15 seconds, heavy 12oz+ canvas 155–160°C 15 seconds, firm pressure, card or towel inside the bag"
+};
+const tndTotes = {
+  label: "Transfers Next Day, DTF on tote bags",
+  url: "https://transfersnextday.co.uk/blogs/dtf-knowledge-centre/can-you-put-dtf-transfers-on-tote-bags",
+  note: "their transfers: cotton and polycotton 157°C, polyester 130°C, 10–15 seconds, medium to firm, hot peel"
+};
+
 const home = { href: "/", label: "Home" };
 
 const designTable = `<div class="guidance">
@@ -41,8 +52,9 @@ const designTable = `<div class="guidance">
 export const fabricPages = [
   {
     path: "/fabrics/cotton/",
-    title: "DTF heat press settings for 100% cotton",
-    description: "DTF on 100% cotton in Celsius: a common cold-peel start of 150–160°C for 10–15 seconds, medium pressure, plus hot peel and glitter.",
+    modified: "2026-12-16",
+    title: "DTF on 100% cotton: heat press temperature and time (°C)",
+    description: "DTF on 100% cotton: cold peel at 150–160°C (302–320°F) for 10–15 seconds, medium pressure, then a second press. Hot peel and glitter rows too.",
     kicker: "Fabric",
     h1: "100% cotton",
     lede: "Cotton is the fabric DTF is bought for. A photograph, a full-colour name, a design with white in it: the transfer carries the ink, including the white, and the cotton does not have to be polyester.",
@@ -156,8 +168,9 @@ ${pyjamaMention()}
   },
   {
     path: "/fabrics/denim/",
-    title: "DTF heat press settings for denim",
-    description: "DTF on denim in Celsius: 160°C for about 15 seconds as a heavy-cotton start, with seams and pockets kept off the platen.",
+    modified: "2026-12-16",
+    title: "DTF on denim: heat press temperature and time (°C)",
+    description: "DTF on denim: 160°C (320°F) for about 15 seconds, medium to firm pressure, cold peel, then a second press. Keep seams, rivets and pockets off the platen.",
     kicker: "Fabric",
     h1: "Denim",
     lede: "Denim is heavy cotton. It holds moisture, and seams hold the platen off the film. The press has to reach the weave without cooking a rectangle into the cloth.",
@@ -185,16 +198,17 @@ ${pyjamaMention()}
   },
   {
     path: "/fabrics/canvas-totes/",
-    title: "DTF heat press settings for canvas and tote bags",
-    description: "DTF on cotton canvas and tote bags: 160°C for about 15 seconds, a proper pre-press, and handles kept off the platen.",
+    modified: "2026-12-16",
+    title: "DTF on canvas tote bags: temperature, time and pressure (°C)",
+    description: "DTF on a cotton canvas tote: 160°C (320°F) for 15 seconds, medium to firm pressure, cold peel, second press. Supplier figures, and why it won't stick.",
     kicker: "Fabric",
-    h1: "Canvas and tote bags",
-    lede: "A cotton tote takes a DTF transfer on the flat panel. It will not take sublimation dye. The awkward part is the bag, not the temperature.",
+    h1: "DTF on canvas and tote bags: temperature and time",
+    lede: "A cotton canvas tote takes a DTF transfer on the flat panel. Start at 160°C (320°F) for 15 seconds, medium to firm pressure, then peel as the sheet says. It will not take sublimation dye. The awkward part is the bag, not the temperature.",
     crumbs: [home, { href: "/fabrics/canvas-totes/", label: "Canvas and tote bags" }],
     schema: "article",
     tableFabric: "canvas",
     tableCaption: "Starting points for canvas and cotton totes",
-    sources: [xpresHow, xpresEvo],
+    sources: [xpresHow, xpresEvo, dtfOwlTotes, tndTotes],
     related: [
       { href: "/fabrics/cotton/", label: "100% cotton" },
       { href: "/fabrics/denim/", label: "Denim" },
@@ -202,13 +216,40 @@ ${pyjamaMention()}
       { href: "/troubleshooting/not-sticking/", label: "Edges that do not stick" }
     ],
     faqs: [
+      { q: "What temperature do you press DTF on a canvas bag?", a: "160°C (320°F) is a sound start for a cold-peel transfer on cotton canvas. That is the top of the 150–160°C band Xpres publish for DTF, which they say can go slightly higher for heavier cotton. DTF Owl list 150–160°C for standard canvas and 155–160°C for heavy 12oz canvas. If your transfer packet gives a figure, use that." },
+      { q: "How long do you press DTF on a tote bag?", a: "About 15 seconds for cold peel on canvas, then a short second press under a cover sheet. Published tote times run from 10–15 seconds (Transfers Next Day) to 12–15 seconds for standard canvas and 15 seconds for heavy canvas (DTF Owl). Hot-peel sheets are usually shorter: start at 10–12 seconds." },
+      { q: "Why is my DTF not sticking to my canvas bag?", a: "Usually it is the bag, not the heat. A handle, the base seam or the gusset under the platen stops the press meeting the panel, and a damp or creased panel lets go at the edges. Put card inside the bag, keep handles and seams off the platen, pre-press until the canvas is dry and flat, and use medium to firm pressure. Check the peel too: peeling a cold-peel sheet early lifts the print." },
       { q: "Can I sublimate a natural canvas shopper?", a: "Only if it is polyester or has a coating sold for sublimation. Ordinary cotton canvas will not take the dye. DTF is the full-colour route. Heat press settings says the same about cotton totes." },
-      { q: "Do I press both sides of the bag at once?", a: "No. You heat a folded layer you did not mean to, and the print on the front can pick up the seam or the handle. Slide one panel flat on the platen and keep the rest of the bag out of the way." }
+      { q: "Do I press both sides of the bag at once?", a: "No. You heat a folded layer you did not mean to, and the print on the front can pick up the seam or the handle. Slide one panel flat on the platen, with card inside the bag, and keep the rest of the bag out of the way. Press the second side separately." }
     ],
     body: `
-<p>Pre-press the panel until the canvas is dry and the fold creases have given up. Then use the top of the common cotton band: 160°C (320°F) for 15 seconds, medium pressure, cold peel, and a second press under a cover. <a href="https://www.xpres.co.uk/direct-to-film-how-to-guide" rel="noopener noreferrer">Xpres</a> include cotton in the DTF method and say heavier cotton may need a slightly higher temperature. They do not print a separate canvas row, so this page does not invent one.</p>
-<p>Handles, the base seam and the other side of the bag must stay off the platen. A handle under the film leaves a line that never bonds. If the tote is coated or laminated, stop and read the packet. Coated fabric is closer to the <a href="/fabrics/nylon/">nylon</a> warning than to this cotton row.</p>
-<p>Hot peel starts at 155–160°C for 10–12 seconds if the sheet says hot. Glitter follows the cold-peel row. A one-colour logo can be vinyl instead. The cotton vinyl notes are on <a href="https://heatpress-settings.co.uk/fabrics/tote-bags/">Heat press settings</a>.</p>
+<p>Pre-press the panel until the canvas is dry and the fold creases have given up. Then use the top of the common cotton band: 160°C (320°F) for 15 seconds, medium to firm pressure, cold peel, and a second press under a cover. <a href="https://www.xpres.co.uk/direct-to-film-how-to-guide" rel="noopener noreferrer">Xpres</a> give 150–160°C for 10–15 seconds with medium pressure as a common DTF setting, and say heavier cotton may need slightly more heat. They do not print a separate canvas row.</p>
+<h2>What transfer suppliers publish for tote bags</h2>
+<p>Two transfer sellers do print tote figures for their own transfers. They sit inside the same band. The one that matters is the sheet that came with your transfers.</p>
+<div class="table-wrap">
+<table>
+  <caption>Published tote and canvas settings (checked 16 December 2026)</caption>
+  <thead><tr><th>Source</th><th>Bag</th><th>Temperature</th><th>Time</th><th>Pressure and peel</th></tr></thead>
+  <tbody>
+    <tr><td><a href="https://www.xpres.co.uk/direct-to-film-how-to-guide" rel="noopener noreferrer">Xpres</a> (general DTF)</td><td>Cotton garments</td><td>150–160°C</td><td>10–15 seconds</td><td>Medium. Slightly hotter for heavier cotton</td></tr>
+    <tr><td rowspan="3"><a href="https://dtfowl.com/iron-on-transfers-for-tote-bags" rel="noopener noreferrer">DTF Owl</a></td><td>Standard cotton canvas</td><td>150–160°C</td><td>12–15 seconds</td><td>Firm, even pressure</td></tr>
+    <tr><td>Heavy canvas (12oz+)</td><td>155–160°C</td><td>15 seconds</td><td>Slightly more heat and time</td></tr>
+    <tr><td>Jute or hessian</td><td>150°C</td><td>12–15 seconds</td><td>Coarse weave loses fine detail</td></tr>
+    <tr><td><a href="https://transfersnextday.co.uk/blogs/dtf-knowledge-centre/can-you-put-dtf-transfers-on-tote-bags" rel="noopener noreferrer">Transfers Next Day</a></td><td>Cotton and polycotton</td><td>157°C</td><td>10–15 seconds</td><td>Medium to firm, hot peel</td></tr>
+  </tbody>
+</table>
+</div>
+<p>The Transfers Next Day figures are for their own transfers, which they peel hot. A cold-peel sheet still waits until it is cold. If a bag is polyester rather than cotton, Transfers Next Day drop to 130°C for their transfers. Use the <a href="/fabrics/polyester/">polyester</a> page for that.</p>
+<h2>Setting up the bag</h2>
+<p>Handles, the base seam and the other side of the bag must stay off the platen. A handle under the film leaves a line that never bonds. DTF Owl say to put cardboard or a folded towel inside the bag, so the panel is flat and the adhesive cannot reach the back. Transfers Next Day say to check that handles, seams and internal folds are not in the pressing area. If the tote is coated or laminated, stop and read the packet. Coated fabric is closer to the <a href="/fabrics/nylon/">nylon</a> warning than to this cotton row.</p>
+<h2>DTF not sticking to a canvas bag?</h2>
+<ul>
+  <li><strong>Something under the platen:</strong> a seam, gusset or handle holds the press off the film. Move the bag so only the flat panel is pressed.</li>
+  <li><strong>Damp or creased canvas:</strong> pre-press for longer. Canvas holds moisture, and a damp panel lets go at the edges. See <a href="/guides/pre-pressing/">pre-pressing</a>.</li>
+  <li><strong>Too little pressure:</strong> thick canvas needs medium to firm pressure. A press set for T-shirts can be too light once a bag and card are inside.</li>
+  <li><strong>Wrong peel:</strong> peeling a cold-peel sheet warm lifts the print. Wait, or check the peel on the sheet.</li>
+</ul>
+<p>Still lifting? Work through <a href="/troubleshooting/not-sticking/">why a DTF transfer is not sticking</a>. Hot peel starts at 155–160°C for 10–12 seconds if the sheet says hot. Glitter follows the cold-peel row. A one-colour logo can be vinyl instead. The cotton vinyl notes are on <a href="https://heatpress-settings.co.uk/fabrics/tote-bags/">Heat press settings</a>.</p>
 `
   },
   {
